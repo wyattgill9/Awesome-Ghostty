@@ -62,6 +62,7 @@ You can support the developers of these projects financially:
 * [Arcarium-ghostty-theme](https://github.com/daniellmiranda/arcarium-ghostty-theme)
 * [Bamboo.nvim](https://github.com/ribru17/bamboo.nvim/tree/master/extras/ghostty)
 * [Base16 & Base24 Ghostty themes via tinted-terminal](https://github.com/tinted-terminal/tinted-terminal)
+* [Blade Runner](https://github.com/alibi85/blade-runner.nvim) - Neon-noir colorscheme with an optional 120 FPS two-pass selective syntax bloom shader
 * [Catppuccin](https://github.com/catppuccin/ghostty) - Soothing pastel theme
 * [Dracula for Ghostty](https://github.com/MohamedElashri/ghostty-dracula)
 * [E-Ink Theme](https://github.com/alexxGmZ/e-ink.ghostty)
