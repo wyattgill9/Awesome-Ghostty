@@ -124,6 +124,7 @@ You can support the developers of these projects financially:
 * [lmux](https://github.com/LiManshiang/lmux) - Native macOS workbench for running CodeBuddy Code and Claude Code agents side by side, built on libghostty, with per-session context meters, automatic conversation resume, and cross-Mac session sync.
 * [lmux](https://github.com/sooftware/lmux) - Lightweight macOS terminal built on libghostty that reads your Ghostty config, with sidebar workspaces and agent status for Claude Code and Codex.
 * [Osscz](https://github.com/kontza/osscz) - Dynamic theme changes based on SSH connections
+* [Ovis World](https://github.com/ricardofelixb/ovis-world) - MIT-licensed 3D Godot studio for monitoring and driving live coding agents (Claude Code, Codex, OpenCode, Pi, Antigravity) with embedded Ghostty WASM terminals on Linux, macOS, and Windows.
 * [Paletty](https://paletty.dev) - Web-based tool to generate, browse a gallery of, and preview color schemes with shader support
 * [PimpMyRice module for Ghostty](https://github.com/pimpmyrice-modules/ghostty)
 * [SparkleBIOS](https://github.com/reactivepixels/sparklebios) - Retro POST screen on every new terminal tab that doubles as a real health check, and ships ten matching Ghostty themes
