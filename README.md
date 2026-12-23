@@ -128,6 +128,7 @@ You can support the developers of these projects financially:
 * [Paletty](https://paletty.dev) - Web-based tool to generate, browse a gallery of, and preview color schemes with shader support
 * [PimpMyRice module for Ghostty](https://github.com/pimpmyrice-modules/ghostty)
 * [SparkleBIOS](https://github.com/reactivepixels/sparklebios) - Retro POST screen on every new terminal tab that doubles as a real health check, and ships ten matching Ghostty themes
+* [ThemeForge](https://suyuelab.com/themeforge/) - Browser-based converter from VS Code JSONC themes to Ghostty config (plus Zed v0.2.0 and .vsix) with OKLCH WCAG 2.1 AA contrast auto-fix.
 * [Themer](https://github.com/the-inconvenience-store/themer) - Generate a native Ghostty theme and matching editor themes from one editable YAML palette.
 * [Vscode-open-ghostty](https://github.com/im7daniel/vscode-open-ghostty) - Open with Ghostty from VS Code
 * [Vscode-reveal-in-ghostty](https://github.com/sapegin/vscode-reveal-in-ghostty) - Reveal projects in Ghostty from VS Code
